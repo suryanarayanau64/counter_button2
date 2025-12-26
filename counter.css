@@ -1,0 +1,38 @@
+@import url('https://fonts.cdnfonts.com/css/samsung-sharp-sans-regular');
+
+body
+{
+    background-color: rgb(10, 13, 13);
+    font-weight: bold;
+    color: white;
+    padding: 50px auto;
+    font-size: 20px;   
+}
+*{
+    margin: 0px;
+    padding: 0px; 
+}
+.Main{
+    display: flex;
+    width: 200px;
+    margin: 250px auto;
+    background-image: radial-gradient(circle, #0a49a8, #007fdb, #00accf, #00d289, #85ed0c);
+    justify-content: center;
+    justify-content: space-between;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 100px rgb(7, 173, 238);
+    font-family: 'Samsung Sharp Sans Bold', sans-serif;
+  
+}
+.counter_button{
+    background: none;
+    border: none;
+    color: white;
+    font-size: 40px; 
+    
+}
+.Incre{
+    text-align: center;  
+    font-size: 40px;  
+}
